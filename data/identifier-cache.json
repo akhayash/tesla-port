@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-20T02:07:39.989Z",
+  "updatedAt": "2026-12-10T09:15:49.979Z",
   "ships": [
     {
       "callSign": "H8WC",
@@ -327,6 +327,14 @@
       "mmsi": "538007768",
       "source": "vesselfinder-scrape",
       "updatedAt": "2026-11-20T02:07:39.989Z"
+    },
+    {
+      "callSign": "HPQI",
+      "name": "PROGRESS ACE",
+      "imo": "9267687",
+      "mmsi": "353514000",
+      "source": "vesselfinder-scrape",
+      "updatedAt": "2026-12-10T09:15:49.979Z"
     }
   ]
 }
