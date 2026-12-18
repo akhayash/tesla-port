@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T09:15:49.979Z",
+  "updatedAt": "2026-12-18T15:39:27.694Z",
   "ships": [
     {
       "callSign": "H8WC",
@@ -335,6 +335,14 @@
       "mmsi": "353514000",
       "source": "vesselfinder-scrape",
       "updatedAt": "2026-12-10T09:15:49.979Z"
+    },
+    {
+      "callSign": "3EDE7",
+      "name": "TIANJIN HIGHWAY",
+      "imo": "9294355",
+      "mmsi": "371559000",
+      "source": "vesselfinder-scrape",
+      "updatedAt": "2026-12-18T15:39:27.694Z"
     }
   ]
 }
