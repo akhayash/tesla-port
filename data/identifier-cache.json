@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T15:39:27.694Z",
+  "updatedAt": "2026-12-19T14:54:34.193Z",
   "ships": [
     {
       "callSign": "H8WC",
@@ -343,6 +343,14 @@
       "mmsi": "371559000",
       "source": "vesselfinder-scrape",
       "updatedAt": "2026-12-18T15:39:27.694Z"
+    },
+    {
+      "callSign": "SGIX",
+      "name": "DON JUAN",
+      "imo": "8879859",
+      "mmsi": "755905000",
+      "source": "vesselfinder-scrape",
+      "updatedAt": "2026-12-19T14:54:34.193Z"
     }
   ]
 }
