@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:54:34.193Z",
+  "updatedAt": "2026-12-30T01:47:55.585Z",
   "ships": [
     {
       "callSign": "H8WC",
@@ -351,6 +351,14 @@
       "mmsi": "755905000",
       "source": "vesselfinder-scrape",
       "updatedAt": "2026-12-19T14:54:34.193Z"
+    },
+    {
+      "callSign": "7KJB",
+      "name": "AURIGA LEADER",
+      "imo": "9402718",
+      "mmsi": "431647000",
+      "source": "vesselfinder-scrape",
+      "updatedAt": "2026-12-30T01:47:55.585Z"
     }
   ]
 }
