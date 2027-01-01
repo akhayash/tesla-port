@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-31T17:01:01.060Z",
+  "scrapedAt": "2027-01-01T01:49:21.625Z",
   "source": "http://www.port.city.yokohama.jp/APP/Pves0040InPlanC",
   "ships": [
     {
@@ -358,7 +358,7 @@
       "grossTonnage": 13864,
       "length": 144.5,
       "status": "実績",
-      "operationStatus": "係留中",
+      "operationStatus": "離岸済",
       "nationality": "フランス共和国",
       "route": "作業船",
       "vesselType": "",
